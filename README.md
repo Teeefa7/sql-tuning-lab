@@ -43,3 +43,5 @@ Every file in `cases/` has sections the bench reads in order: `@@reset` (puts th
 
 - Reads inside scalar functions are not reported by `SET STATISTICS IO`, which is why case 3 is judged on time. This is a common trap when tuning.
 - `tools/Validate` checks that every script parses, using Microsoft's T-SQL parser (ScriptDom).
+
+See also: [OpsDesk](https://github.com/Teeefa7/opsdesk), an ASP.NET Core + Angular admin and reporting portal.

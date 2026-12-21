@@ -1,0 +1,10 @@
+# SQL Server 2022 Developer edition for the lab.
+# Starting it means you accept the SQL Server EULA: put ACCEPT_EULA=Y in a .env file next to this file.
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    environment:
+      ACCEPT_EULA: ${ACCEPT_EULA:-N}
+      MSSQL_SA_PASSWORD: ${SA_PASSWORD:-TuningLab_Pass1}
+      MSSQL_PID: Developer
+    ports: ["1433:1433"]

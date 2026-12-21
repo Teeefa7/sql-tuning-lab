@@ -1,0 +1,6 @@
+case,title,before_ms,after_ms,before_reads,after_reads,time_gain_pct
+case1,Date filter + missing index,107.7,9.4,6171,118,91.3
+case2,Parameter type mismatch,21.9,1.0,554,9,95.6
+case3,Scalar function per row,601.8,51.8,2416,7746,91.4
+case4,Row-by-row cursor update,14206.4,330.3,284226,355609,97.7
+case5,Catch-all search procedure,26.8,2.6,5244,3,90.5
